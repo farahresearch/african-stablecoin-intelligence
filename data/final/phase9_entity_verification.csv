@@ -1,0 +1,6 @@
+entity,country,chain,address,matched_rows,found
+VALR,South Africa,ethereum,0x05CdB1526F6e224e02919a4C018D9784Ea25eb3d,0,False
+Luno,South Africa,ethereum,0x416299AAde6443e6F6e8ab67126e65a7F606eeF5,0,False
+Remitano,Kenya,ethereum,0xB8356a14E2610315f4D6604C71738C7F2ef7aa2a,0,False
+Busha,Nigeria,bitcoin,3QS8mSeJHxXMKYrt8Rxow83gC9M3j6itdo,0,False
+Quidax,Nigeria,bitcoin,bc1q4llkz8qld4sk99jfazvnlmdszr0unm9uuy0puk,0,False

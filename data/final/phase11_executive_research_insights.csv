@@ -1,0 +1,14 @@
+Insight_Category,Metric,Finding,Interpretation
+Overall Market,Total Stablecoin Volume,$3.685 trillion,The observed ecosystem represents substantial stablecoin economic activity across the three analyzed blockchain networks.
+Overall Market,Total Transactions,260.95 million,"Transaction activity is extremely large, indicating a highly active stablecoin transfer environment."
+Stablecoin Structure,Dominant Stablecoin,USDC,USDC is the leading stablecoin by observed market volume and transaction activity.
+Stablecoin Structure,Stablecoin Transaction Leader,USDC,"USDC also leads in transaction share, indicating broad usage across the observed ecosystem."
+Stablecoin Structure,Largest Average Transfer Size,DAI,"DAI records the largest average transfer size despite its smaller overall market share, suggesting a more specialized high-value transfer role."
+Cross-Chain Structure,Volume Dominance,Ethereum,"Ethereum holds the majority of observed stablecoin volume, making it the primary liquidity center in value terms."
+Cross-Chain Structure,Transaction Dominance,Polygon,"Polygon processes the majority of observed transactions, indicating strong transaction-level activity despite lower total volume."
+Cross-Chain Structure,Largest Average Transfer,"$187,591.76",Ethereum's larger average transfer size suggests that higher-value stablecoin movements are concentrated on the network.
+Wallet Intelligence,Top 1% Wallet Share,79.41%,"A very small group of wallets controls the majority of observed stablecoin volume, indicating strong whale concentration."
+Wallet Intelligence,Top 10% Wallet Share,97.16%,"The top 10% of wallets account for almost all observed volume, reinforcing the highly concentrated nature of the ecosystem."
+Wallet Intelligence,Liquidity Structure,Highly Concentrated / Whale Dominated,Stablecoin liquidity is strongly concentrated among a small number of high-volume wallets rather than evenly distributed across the observed wallet population.
+African Ecosystem,Exchange Attribution,0 of 5 candidate exchange addresses observed,"The study investigated five candidate African exchange entities, but none could be directly attributed to observed activity in the master dataset."
+Research Limitation,Primary Data Limitation,Incomplete public exchange wallet attribution,The absence of publicly verifiable exchange wallet addresses limits direct exchange-level attribution and country-specific conclusions.
